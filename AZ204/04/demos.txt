@@ -1,0 +1,5 @@
+Course repository: https://github.com/pluralsight-cloud/az-204-app-container-solutions-implementing
+
+Demonstration application: https://github.com/WayneHoggett-ACG/CarvedRockFitness
+
+Fork the demonstration application repository to follow-along with demonstrations.
